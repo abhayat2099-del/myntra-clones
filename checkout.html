@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Myntra</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="checkout">
+    <div class="top-message">
+        YOUR NEXT GREAT FIND IS CLOSE <span>•</span> FREE DELIVERY ON ORDERS ABOVE ₹999
+    </div>
+
+    <header class="site-header">
+        <a class="logo" href="index.html#home" aria-label="Myntra home">M</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+        <nav class="main-nav" id="mainNav" aria-label="Main menu">
+            <div class="nav-item men-link"><a href="index.html#categories">MEN</a></div>
+            <div class="nav-item women-link"><a href="index.html#categories">WOMEN</a></div>
+            <div class="nav-item kids-link"><a href="index.html#categories">KIDS</a></div>
+            <div class="nav-item home-link"><a href="index.html#products">HOME</a></div>
+            <div class="nav-item beauty-link"><a href="index.html#products">BEAUTY</a></div>
+            <div class="nav-item genz-link"><a href="index.html#categories">GENZ</a></div>
+            <div class="nav-item studio-link"><a href="index.html#products">STUDIO <sup>NEW</sup></a></div>
+        </nav>
+        <form class="search-box" id="searchForm">
+            <button type="submit" aria-label="Search">⌕</button>
+            <input id="searchInput" type="search" placeholder="Search for products, brands and more">
+        </form>
+        <div class="header-actions">
+            <button class="header-action" id="profileButton" type="button">
+                <span class="action-icon">♙</span><span>Profile</span>
+            </button>
+            <button class="header-action" id="wishlistButton" type="button">
+                <span class="action-icon">♡</span><span>Wishlist</span>
+                <span class="count-badge" id="wishlistCount">0</span>
+            </button>
+            <a class="header-action" id="checkoutButton" href="checkout.html" aria-current="page">
+                <span class="action-icon">▱</span><span>Checkout</span>
+                <span class="count-badge" id="checkoutCount">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="page-width checkout-page">
+        <div class="checkout-heading">
+            <div>
+                <p class="small-heading">A FEW DETAILS, THEN IT'S YOURS</p>
+                <h1>CHECKOUT</h1>
+            </div>
+            <div class="checkout-steps" aria-label="Checkout progress">
+                <span class="complete">01 <b>Address</b></span>
+                <span class="complete">02 <b>Payment</b></span>
+                <span>03 <b>Review</b></span>
+            </div>
+        </div>
+
+        <div class="checkout-layout" id="checkoutContents">
+            <form class="checkout-form" id="checkoutForm">
+                <section class="checkout-section">
+                    <div class="checkout-section-heading">
+                        <span>01</span>
+                        <div>
+                            <h2>Delivery address</h2>
+                            <p>Where should we send your order?</p>
+                        </div>
+                    </div>
+                    <div class="address-fields">
+                        <label>Full name<input name="name" autocomplete="name" required placeholder="Name on the door"></label>
+                        <label>Mobile number<input name="phone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" required placeholder="10-digit mobile number"></label>
+                        <label class="field-wide">Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+                        <label class="field-wide">Address<input name="address" autocomplete="street-address" required placeholder="House number, street and area"></label>
+                        <label>City<input name="city" autocomplete="address-level2" required placeholder="City"></label>
+                        <label>PIN code<input name="pincode" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{6}" required placeholder="6-digit PIN code"></label>
+                        <label class="field-wide">State<input name="state" autocomplete="address-level1" required placeholder="State"></label>
+                    </div>
+                </section>
+
+                <section class="checkout-section">
+                    <div class="checkout-section-heading">
+                        <span>02</span>
+                        <div>
+                            <h2>Payment method</h2>
+                            <p>Choose how you would like to pay. This demo won't charge you.</p>
+                        </div>
+                    </div>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="upi" required>
+                            <span class="payment-icon">UPI</span>
+                            <span><strong>UPI</strong><small>Pay using your UPI app</small></span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="card">
+                            <span class="payment-icon">▭</span>
+                            <span><strong>Credit or debit card</strong><small>Visa, Mastercard and more</small></span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="cod">
+                            <span class="payment-icon">₹</span>
+                            <span><strong>Cash on delivery</strong><small>Pay when your order arrives</small></span>
+                        </label>
+                    </div>
+                </section>
+
+                <p class="checkout-assurance"><span>◇</span> Your order details are stored only in this browser demo.</p>
+                <button class="place-order-button checkout-submit" type="submit">PLACE ORDER</button>
+            </form>
+
+            <aside class="checkout-summary">
+                <div class="summary-title">
+                    <h2>YOUR ORDER</h2>
+                    <a href="index.html#products">Keep exploring</a>
+                </div>
+                <div class="checkout-items" id="checkoutItems" aria-live="polite"></div>
+                <div class="checkout-totals">
+                    <div class="summary-row"><span>Item total</span><span id="subtotal">₹0</span></div>
+                    <div class="summary-row"><span>Delivery</span><span id="deliveryFee">₹0</span></div>
+                    <hr>
+                    <div class="summary-row total-row"><strong>To pay</strong><strong id="grandTotal">₹0</strong></div>
+                    <p class="summary-note">Free delivery on orders above ₹999.</p>
+                </div>
+            </aside>
+        </div>
+
+        <section class="empty-checkout" id="emptyCheckout" hidden>
+            <span class="empty-checkout-mark">✦</span>
+            <p class="small-heading">YOUR NEXT FIND IS OUT THERE</p>
+            <h2>Nothing to check out just yet</h2>
+            <p>Explore the edit and add something you love.</p>
+            <a class="detail-add-button" href="index.html#products">EXPLORE THE EDIT</a>
+        </section>
+
+        <section class="checkout-success" id="checkoutSuccess" hidden aria-live="polite">
+            <span class="success-mark">✓</span>
+            <p class="small-heading">ORDER PLACED</p>
+            <h2>Thanks for your order!</h2>
+            <p>This is a demo checkout. No payment was taken and no order was sent.</p>
+            <a class="detail-add-button" href="index.html#products">KEEP EXPLORING</a>
+        </section>
+    </main>
+
+    <footer class="simple-footer">
+        <a class="logo footer-logo" href="index.html#home" aria-label="Myntra home">M</a>
+        <span>100% original finds · Easy 14-day returns · Secure checkout</span>
+        <a href="index.html#products">Continue exploring →</a>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Myntra | Fashion Sale</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body data-page="home">
+        <div class="top-message">
+            BIG FASHION SALE IS LIVE <span>•</span> EXTRA ₹400 OFF WITH CODE MYNTRA400
+        </div>
+
+        <header class="site-header">
+            <a class="logo" href="index.html#home" aria-label="Myntra home">M</a>
+
+            <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main menu">
+                <div class="nav-item men-link">
+                    <a href="index.html#categories">MEN</a>
+                    <div class="dropdown-menu">
+                        <a href="#categories">Topwear</a>
+                        <a href="#categories">Casual shirts</a>
+                        <a href="#categories">Sportswear</a>
+                        <a href="#products">Shop the sale</a>
+                    </div>
+                </div>
+                <div class="nav-item women-link">
+                    <a href="index.html#categories">WOMEN</a>
+                    <div class="dropdown-menu">
+                        <a href="#categories">Ethnic wear</a>
+                        <a href="#categories">Western wear</a>
+                        <a href="#categories">Activewear</a>
+                        <a href="#products">Shop the sale</a>
+                    </div>
+                </div>
+                <div class="nav-item kids-link"><a href="index.html#categories">KIDS</a></div>
+                <div class="nav-item home-link"><a href="index.html#products">HOME</a></div>
+                <div class="nav-item beauty-link"><a href="index.html#products">BEAUTY</a></div>
+                <div class="nav-item genz-link"><a href="index.html#categories">GENZ</a></div>
+                <div class="nav-item studio-link"><a href="index.html#products">STUDIO <sup>NEW</sup></a></div>
+            </nav>
+
+            <form class="search-box" id="searchForm">
+                <button type="submit" aria-label="Search">⌕</button>
+                <input id="searchInput" type="search" placeholder="Search for products, brands and more">
+            </form>
+
+            <div class="header-actions">
+                <button class="header-action" id="profileButton" type="button">
+                    <span class="action-icon">♙</span>
+                    <span>Profile</span>
+                </button>
+                <button class="header-action" id="wishlistButton" type="button">
+                    <span class="action-icon">♡</span>
+                    <span>Wishlist</span>
+                    <span class="count-badge" id="wishlistCount">0</span>
+                </button>
+                <a class="header-action" id="checkoutButton" href="checkout.html">
+                    <span class="action-icon">▱</span>
+                    <span>Checkout</span>
+                    <span class="count-badge" id="checkoutCount">0</span>
+                </a>
+            </div>
+        </header>
+
+        <main id="home">
+            <div class="page-width">
+                <img class="coupon-banner" src="assets/coupon-banner.png" alt="Flat 400 rupees off with code Myntra400">
+
+                <a class="hero-banner" href="#categories" aria-label="Shop the Black Friday sale">
+                    <img src="assets/sale-hero.png" alt="Black Friday sale. Bigger brands, bolder finds. 50 to 80 percent off.">
+                </a>
+
+                <section class="bank-offer" aria-label="Bank and brand offers">
+                    <img src="assets/bank-offer.png" alt="Powered by Crocs, Vero Moda and Theater. Get cashback and instant discount with select cards.">
+                </section>
+
+                <div class="tgif-banner">
+                    <img src="assets/tgif-deals.png" alt="TGIF Deals">
+                </div>
+
+                <section class="categories-section" id="categories">
+                    <div class="section-heading">
+                        <p class="small-heading">FIND YOUR NEXT FAVOURITE</p>
+                        <h1>SHOP BY CATEGORY</h1>
+                        <p>Fresh styles for every kind of day</p>
+                    </div>
+
+                    <div class="category-grid">
+                        <a class="category-card" href="#products">
+                            <img src="assets/category-ethnic.png" alt="Woman wearing a pink ethnic outfit">
+                            <div class="category-info">
+                                <h2>Ethnic Wear</h2>
+                                <p>50–80% OFF</p>
+                                <span>Shop now →</span>
+                            </div>
+                        </a>
+                        <a class="category-card" href="#products">
+                            <img src="assets/category-casual-new.jpg" alt="Model in a modern casual outfit">
+                            <div class="category-info">
+                                <h2>Casual Wear</h2>
+                                <p>40–80% OFF</p>
+                                <span>Shop now →</span>
+                            </div>
+                        </a>
+                        <a class="category-card" href="#products">
+                            <img src="assets/category-mens-active.png" alt="Men's activewear outfit">
+                            <div class="category-info">
+                                <h2>Men's Activewear</h2>
+                                <p>30–70% OFF</p>
+                                <span>Shop now →</span>
+                            </div>
+                        </a>
+                        <a class="category-card" href="#products">
+                            <img src="assets/category-womens-active.png" alt="Women's activewear outfit">
+                            <div class="category-info">
+                                <h2>Women's Activewear</h2>
+                                <p>30–70% OFF</p>
+                                <span>Shop now →</span>
+                            </div>
+                        </a>
+                        <a class="category-card" href="#products">
+                            <img src="assets/category-western-new.jpg" alt="Woman in a contemporary western look">
+                            <div class="category-info">
+                                <h2>Western Wear</h2>
+                                <p>40–80% OFF</p>
+                                <span>Shop now →</span>
+                            </div>
+                        </a>
+                        <a class="category-card" href="#products">
+                            <img src="assets/category-sportswear-new.jpg" alt="Athlete in activewear">
+                            <div class="category-info">
+                                <h2>Sportswear</h2>
+                                <p>30–80% OFF</p>
+                                <span>Shop now →</span>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <section class="products-section" id="products">
+                    <div class="products-heading">
+                        <div>
+                            <p class="small-heading">A FEW GOOD FINDS</p>
+                            <h2>THE BLACK FRIDAY EDIT</h2>
+                        </div>
+                        <p class="search-hint">Use the search bar to find a deal</p>
+                    </div>
+
+                    <div class="product-grid" id="productGrid">
+                        <article class="product-card" data-keywords="luggage travel suitcase weekend bag">
+                            <div class="product-photo">
+                                <img src="assets/trend-luggage.png" alt="Fashion couple with pink travel luggage">
+                                <button class="heart-button" type="button" aria-label="Add luggage to wishlist">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <p class="product-brand">Travel Edit</p>
+                                <h3>Weekend Luggage Set</h3>
+                                <p class="product-note">Lightweight and ready to go</p>
+                                <div class="price-line"><strong>₹1,499</strong><del>₹2,999</del><span>50% OFF</span></div>
+                            <a class="add-button" href="product.html?id=luggage">VIEW DETAILS</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-keywords="backpack travel bag casual">
+                            <div class="product-photo">
+                                <img src="assets/trend-backpack.png" alt="Backpack for a day outdoors">
+                                <button class="heart-button" type="button" aria-label="Add backpack to wishlist">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <p class="product-brand">Everyday Carry</p>
+                                <h3>Adventure Backpack</h3>
+                                <p class="product-note">A handy pick for busy days</p>
+                                <div class="price-line"><strong>₹899</strong><del>₹1,799</del><span>50% OFF</span></div>
+                            <a class="add-button" href="product.html?id=backpack">VIEW DETAILS</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-keywords="watch accessories gold style">
+                            <div class="product-photo">
+                                <img src="assets/trend-watch.png" alt="Gold-toned wristwatch">
+                                <button class="heart-button" type="button" aria-label="Add watch to wishlist">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <p class="product-brand">Style Accessories</p>
+                                <h3>Classic Gold Watch</h3>
+                                <p class="product-note">A little shine for every outfit</p>
+                                <div class="price-line"><strong>₹1,999</strong><del>₹3,999</del><span>50% OFF</span></div>
+                            <a class="add-button" href="product.html?id=watch">VIEW DETAILS</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-keywords="beauty skincare sunscreen skin care">
+                            <div class="product-photo">
+                                <img src="assets/trend-skincare.png" alt="Skincare products">
+                                <button class="heart-button" type="button" aria-label="Add skincare to wishlist">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <p class="product-brand">Beauty Picks</p>
+                                <h3>Daily Skincare Kit</h3>
+                                <p class="product-note">Simple care for your routine</p>
+                                <div class="price-line"><strong>₹499</strong><del>₹999</del><span>50% OFF</span></div>
+                            <a class="add-button" href="product.html?id=skincare">VIEW DETAILS</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-keywords="festive ethnic wear outfit celebration">
+                            <div class="product-photo">
+                                <img src="assets/trend-festive.png" alt="Two women dressed for a celebration">
+                                <button class="heart-button" type="button" aria-label="Add festive outfit to wishlist">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <p class="product-brand">Festive Edit</p>
+                                <h3>Celebration Looks</h3>
+                                <p class="product-note">Dress up for the good times</p>
+                                <div class="price-line"><strong>₹1,299</strong><del>₹2,599</del><span>50% OFF</span></div>
+                            <a class="add-button" href="product.html?id=festive">VIEW DETAILS</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-keywords="home decor plates dinnerware table">
+                            <div class="product-photo">
+                                <img src="assets/trend-home.png" alt="Decorative plates and home accessories">
+                                <button class="heart-button" type="button" aria-label="Add home decor to wishlist">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <p class="product-brand">Home Finds</p>
+                                <h3>Printed Dinnerware Set</h3>
+                                <p class="product-note">Make your table feel special</p>
+                                <div class="price-line"><strong>₹799</strong><del>₹1,599</del><span>50% OFF</span></div>
+                            <a class="add-button" href="product.html?id=home">VIEW DETAILS</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <p class="no-results" id="noResults" hidden>No deals found. Try another search.</p>
+                </section>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h2>DISCOVER THE EDIT</h2>
+                    <a href="#categories">Men</a>
+                    <a href="#categories">Women</a>
+                    <a href="#categories">Kids</a>
+                    <a href="#products">Home & living</a>
+                    <a href="#products">Beauty</a>
+                    <a href="#products">Trending now</a>
+                </div>
+                <div class="footer-column">
+                    <h2>HERE TO HELP</h2>
+                    <a href="#products">Contact & support</a>
+                    <a href="#products">Shipping information</a>
+                    <a href="#products">Returns within 14 days</a>
+                    <a href="#products">Frequently asked questions</a>
+                    <a href="#products">Privacy & terms</a>
+                </div>
+                <div class="footer-column app-column">
+                    <h2>STYLE, DELIVERED</h2>
+                    <p class="footer-description">Discover new-season finds and offers in the Myntra app.</p>
+                    <div class="app-buttons">
+                        <a href="#home">▶ Google Play</a>
+                        <a href="#home">● App Store</a>
+                    </div>
+                    <h2 class="keep-in-touch">FOLLOW THE GOOD STUFF</h2>
+                    <p class="social-links">Instagram　 Pinterest　 YouTube</p>
+                </div>
+                <div class="footer-promises">
+                    <p><span>✓</span><span><strong>100% ORIGINAL</strong><br>Quality you can trust</span></p>
+                    <p><span>↺</span><span><strong>EASY RETURNS</strong><br>Within 14 days of delivery</span></p>
+                    <p><span>◇</span><span><strong>SECURE CHECKOUT</strong><br>Your details stay protected</span></p>
+                </div>
+            </div>
+            <p class="copyright">Made with care for your next great find · Student project</p>
+        </footer>
+
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </body>
+</html>

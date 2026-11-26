@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product details | Myntra</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="product">
+    <div class="top-message">
+        BIG FASHION SALE IS LIVE <span>•</span> EXTRA ₹400 OFF WITH CODE MYNTRA400
+    </div>
+
+    <header class="site-header">
+        <a class="logo" href="index.html#home" aria-label="Myntra home">M</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+        <nav class="main-nav" id="mainNav" aria-label="Main menu">
+            <div class="nav-item men-link"><a href="index.html#categories">MEN</a></div>
+            <div class="nav-item women-link"><a href="index.html#categories">WOMEN</a></div>
+            <div class="nav-item kids-link"><a href="index.html#categories">KIDS</a></div>
+            <div class="nav-item home-link"><a href="index.html#products">HOME</a></div>
+            <div class="nav-item beauty-link"><a href="index.html#products">BEAUTY</a></div>
+            <div class="nav-item genz-link"><a href="index.html#categories">GENZ</a></div>
+            <div class="nav-item studio-link"><a href="index.html#products">STUDIO <sup>NEW</sup></a></div>
+        </nav>
+        <form class="search-box" id="searchForm">
+            <button type="submit" aria-label="Search">⌕</button>
+            <input id="searchInput" type="search" placeholder="Search for products, brands and more">
+        </form>
+        <div class="header-actions">
+            <button class="header-action" id="profileButton" type="button">
+                <span class="action-icon">♙</span><span>Profile</span>
+            </button>
+            <button class="header-action" id="wishlistButton" type="button">
+                <span class="action-icon">♡</span><span>Wishlist</span>
+                <span class="count-badge" id="wishlistCount">0</span>
+            </button>
+            <a class="header-action" id="checkoutButton" href="checkout.html">
+                <span class="action-icon">▱</span><span>Checkout</span>
+                <span class="count-badge" id="checkoutCount">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="page-width detail-page">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> <span>›</span> <a href="index.html#products">Sale picks</a> <span>›</span>
+            <span id="breadcrumbName">Product</span>
+        </nav>
+
+        <section class="product-detail-layout">
+            <div class="detail-photo-wrap">
+                <img id="detailImage" class="detail-image" src="assets/trend-luggage.png" alt="Featured product">
+                <span class="detail-photo-tag">SALE EDIT · 50% OFF</span>
+            </div>
+
+            <div class="detail-info">
+                <p class="detail-brand" id="detailBrand">Travel Edit</p>
+                <h1 id="detailName">Weekend Luggage Set</h1>
+                <p class="detail-description" id="detailDescription">Lightweight and ready to go.</p>
+                <div class="rating-line"><span>★★★★☆</span> <span>4.4</span> | 1.2k ratings</div>
+                <hr>
+                <div class="detail-price">
+                    <strong id="detailPrice">₹1,499</strong>
+                    <del id="detailOldPrice">₹2,999</del>
+                    <span id="detailDiscount">(50% OFF)</span>
+                </div>
+                <p class="tax-message">inclusive of all taxes</p>
+
+                <h2>Product highlights</h2>
+                <ul class="detail-points">
+                    <li>Thoughtfully picked for the sale edit</li>
+                    <li>Easy to style and enjoy every day</li>
+                    <li>Easy returns within 14 days of delivery</li>
+                </ul>
+
+                <div class="quantity-row">
+                    <label for="quantitySelect">Quantity</label>
+                    <select id="quantitySelect">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+
+                <div class="detail-buttons">
+                    <button class="detail-add-button" id="detailAddButton" type="button">ADD TO CHECKOUT</button>
+                    <a class="detail-checkout-link" href="checkout.html">GO TO CHECKOUT</a>
+                </div>
+
+                <div class="delivery-box">
+                    <strong>Delivery & returns</strong>
+                    <p>Usually delivered within 5–7 days. Free delivery on orders above ₹999.</p>
+                    <p>Easy returns within 14 days. Secure checkout on every order.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-extra" aria-label="Shopping information">
+            <div><span>01</span><h2>Picked for you</h2><p>Explore a considered edit of everyday favourites and standout finds.</p></div>
+            <div><span>02</span><h2>Made easy</h2><p>Choose your quantity and review your order before checkout.</p></div>
+            <div><span>03</span><h2>Shop with confidence</h2><p>Clear pricing, secure checkout and easy returns within 14 days.</p></div>
+        </section>
+    </main>
+
+    <footer class="simple-footer">
+        <a class="logo footer-logo" href="index.html#home" aria-label="Myntra home">M</a>
+        <span>100% original finds · Easy 14-day returns · Secure checkout</span>
+        <a href="index.html#products">Continue exploring →</a>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
